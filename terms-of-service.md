@@ -1,6 +1,8 @@
+[tiktokivZfZi3IPNEqm2Qtme7G8wsUoy10ukxZ (1).txt](https://github.com/user-attachments/files/35556012/tiktokivZfZi3IPNEqm2Qtme7G8wsUoy10ukxZ.1.txt)
 # Social Publisher Terms of Service
 
-**Effective date:** November 27, 2026
+**Effective date:** November 2
+tiktok-developers-site-verification=ivZfZi3IPNEqm2Qtme7G8wsUoy10ukxZ7, 2026
 
 ## 1. Agreement
 
